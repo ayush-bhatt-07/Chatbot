@@ -1,0 +1,6 @@
+python-dotenv
+groq
+langchain-groq
+langchain-core
+streamlit
+git add .gitignore
